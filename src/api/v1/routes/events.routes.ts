@@ -1,10 +1,11 @@
-import { Router } from "express";
+import type { Router } from "express";
+import express from "express";
 import { z } from "zod";
 import * as ctrl from "../controllers/events.controller";
 import { authenticate, authorize } from "../../../middlewares/auth.middleware";
 import { validate } from "../../../middlewares/validate.middleware";
 
-const router = Router();
+const router = express.Router();
 
 router.get("/", ctrl.list);
 router.get("/popular", ctrl.popular);

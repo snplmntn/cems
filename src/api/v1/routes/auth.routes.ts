@@ -1,9 +1,10 @@
-import { Router } from "express";
+import type { Router } from "express";
+import express from "express";
 import { z } from "zod";
 import { validate } from "../../../middlewares/validate.middleware";
 import * as ctrl from "../controllers/auth.controller";
 
-const router = Router();
+const router = express.Router();
 
 const registerSchema = z.object({
   body: z.object({

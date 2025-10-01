@@ -1,4 +1,4 @@
-import { Request, Response } from "express";
+import type { Request, Response } from "express";
 import catchAsync from "../../../utils/catchAsync";
 import * as svc from "../../../services/registrations.service";
 import * as eventSvc from "../../../services/events.service";

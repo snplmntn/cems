@@ -1,4 +1,4 @@
-import { Request, Response, NextFunction } from "express";
+import type { Request, Response, NextFunction } from "express";
 
 const sanitize = (input: any): any => {
   if (Array.isArray(input)) return input.map(sanitize);

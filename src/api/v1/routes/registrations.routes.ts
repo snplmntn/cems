@@ -1,8 +1,9 @@
-import { Router } from "express";
+import type { Router } from "express";
+import express from "express";
 import { authenticate } from "../../../middlewares/auth.middleware";
 import * as ctrl from "../controllers/registrations.controller";
 
-const router = Router();
+const router = express.Router();
 
 router.use(authenticate);
 router.get("/event/:eventId", ctrl.listForEvent);

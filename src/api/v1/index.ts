@@ -1,7 +1,8 @@
-import { Router } from "express";
+import type { Router } from "express";
+import express from "express";
 import cemsRoutes from "./routes/cems";
 
-const router = Router();
+const router = express.Router();
 
 router.use("/", cemsRoutes);
 

@@ -1,8 +1,9 @@
-import { Router } from "express";
+import type { Router } from "express";
+import express from "express";
 import * as ctrl from "../controllers/users.controller";
 import { authenticate, authorize } from "../../../middlewares/auth.middleware";
 
-const router = Router();
+const router = express.Router();
 
 router.use(authenticate);
 router.get("/", authorize("admin"), ctrl.list);
